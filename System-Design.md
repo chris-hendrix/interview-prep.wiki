@@ -1,5 +1,9 @@
-# Delivery Framework
+# Resources
 
+* [Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare)  
+* [System Design School](https://systemdesignschool.io/problems)
+
+# Delivery Framework
 ## **1 Requirements (~5 minutes)**
 
 * **Functional:** Choose 3 “User should be able to…”  
@@ -195,3 +199,7 @@
 * **Capacity:** One shard supports 4MB RPS, 1MB WPS (can be **expensive**)  
 * **When to use:** Most cases  
 * **When NOT to use:** Cost (reads + writes + storage), joins, vendor lock-in
+
+# Template
+![Template](https://systemdesignschool.io/concepts/design-template/design-diagram.png)
+
